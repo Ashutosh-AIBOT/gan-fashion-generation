@@ -11,6 +11,8 @@ from pathlib import Path
 # Fix path to import from project root
 sys.path.append(str(Path(__file__).resolve().parent))
 from dashboard_core import (
+import utils.transport
+import utils.session
     load_generator, generate_images, get_training_curves,
     get_epoch_grids, get_mode_coverage
 )
